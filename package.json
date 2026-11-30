@@ -23,31 +23,31 @@
     "prepare": "git config core.hooksPath .githooks"
   },
   "dependencies": {
-    "@nuxt/ui": "4.11.3",
-    "@supabase/supabase-js": "2.117.3",
+    "@nuxt/ui": "4.12.0",
+    "@supabase/supabase-js": "2.118.0",
     "tailwindcss": "4.3.3",
-    "vue": "3.5.43",
+    "vue": "3.5.44",
     "vue-router": "5.4.0"
   },
   "devDependencies": {
-    "@types/node": "26.6.4",
-    "@vitejs/plugin-vue": "6.0.9",
+    "@types/node": "26.6.5",
+    "@vitejs/plugin-vue": "6.0.10",
     "@vue/test-utils": "2.5.1",
     "eslint": "10.12.0",
-    "eslint-plugin-oxlint": "1.87.0",
+    "eslint-plugin-oxlint": "1.88.0",
     "eslint-plugin-vue": "10.11.1",
-    "jsdom": "30.1.2",
+    "jsdom": "30.1.3",
     "lint-staged": "17.6.0",
-    "oxfmt": "0.72.0",
-    "oxlint": "1.87.0",
-    "oxlint-tsgolint": "7.0.2003",
+    "oxfmt": "0.73.0",
+    "oxlint": "1.88.0",
+    "oxlint-tsgolint": "7.0.2004",
     "sharp": "0.35.5",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.71.1",
+    "typescript-eslint": "8.71.2",
     "vite": "8.3.4",
     "vite-plugin-pwa": "2.0.0",
-    "vitest": "5.0.3",
-    "vue-tsc": "3.3.12"
+    "vitest": "5.0.5",
+    "vue-tsc": "3.3.13"
   },
   "lint-staged": {
     "src/**/*.{ts,tsx,vue}": [
@@ -55,5 +55,5 @@
       "oxfmt --write --no-error-on-unmatched-pattern"
     ]
   },
-  "packageManager": "pnpm@12.10.1"
+  "packageManager": "pnpm@12.14.0"
 }
